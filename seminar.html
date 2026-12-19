@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>セミナーのお申し込み｜株式会社こころざし</title>
+<meta name="description" content="株式会社こころざしが開催するセミナー・研修のお申し込みページです。">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+[hidden]{display:none!important}
+.sm-info{background:#fff;border-radius:16px;padding:22px 28px;box-shadow:var(--sh);max-width:760px;margin:0 auto 24px}
+.sm-info h2{font-size:20px;color:var(--navy);margin:0 0 10px}
+.sm-info dl{display:grid;grid-template-columns:5em 1fr;gap:6px 12px;margin:0}
+.sm-info dt{font-weight:700;color:var(--navy)}.sm-info dd{margin:0}
+.form fieldset{border:0;padding:0;margin:0 0 18px}
+.form legend{font-weight:700;color:var(--navy);font-size:15px;margin-bottom:6px}
+.form legend small{color:#C0392B;font-weight:400;margin-left:6px;font-size:12px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .pay label{display:flex;align-items:flex-start;gap:10px;margin:0;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;font-weight:700}
+.form .pay label small{display:block;color:var(--mute);margin:2px 0 0;font-size:12.5px}
+.form .pay input{width:auto;margin:4px 0 0;flex:none}
+.form .pay label:has(input:checked){border-color:var(--navy);background:#F2F6FA}
+.total{font-size:15px;color:var(--navy);font-weight:700;text-align:right;margin:-6px 0 18px}
+.total b{font-size:24px}
+.done-box{background:#fff;border-radius:16px;padding:30px 28px;box-shadow:var(--sh);max-width:760px;margin:0 auto}
+.done-box h2{color:var(--navy);font-size:20px;margin-top:0}
+.done-box table{width:100%;border-collapse:collapse;margin:14px 0}
+.done-box th,.done-box td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left}
+.done-box th{background:var(--bg);color:var(--navy);white-space:nowrap;width:7em}
+.err{color:#C0392B;font-weight:700}
+@media(max-width:600px){.pay{grid-template-columns:1fr}.sm-info,.form,.done-box{padding:22px 18px}}
+</style>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1E3A5F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="株式会社こころざし">
+<meta property="og:title" content="セミナーのお申し込み｜株式会社こころざし">
+<meta property="og:description" content="株式会社こころざしが開催するセミナー・研修のお申し込みページです。">
+<meta property="og:url" content="https://kokorozashi-support.com/seminar">
+<meta property="og:image" content="https://kokorozashi-support.com/assets/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="index.html"><img src="assets/img/logo.png" alt=""><span><b>株式会社こころざし</b><small>外国人材の受け入れ相談窓口</small></span></a>
+    <nav class="nav"><a href="index.html">トップ</a><a href="seido.html">制度のちがい</a><a href="gyoushu.html">業種別</a><a href="flow.html">ご相談の流れ</a><a href="company.html">会社概要</a></nav>
+    <a class="hd-tel" href="tel:0434003610"><small>お電話（木曜定休）</small>043-400-3610</a>
+    <a class="hd-cta" href="shindan.html">3分で受け入れ診断</a>
+    <button class="burger" id="burger" aria-label="メニュー"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="nav-sp" id="navsp"><a href="index.html">トップ</a><a href="seido.html">制度のちがい</a><a href="gyoushu.html">業種別</a><a href="flow.html">ご相談の流れ</a><a href="company.html">会社概要</a><a href="shindan.html">3分で受け入れ診断</a><a href="recruit.html">採用情報（講師・企画営業を募集中）</a>
+    <div class="sp-cta"><a href="tel:0434003610">電話する</a><a class="l" href="index.html#contact">LINEで相談</a></div>
+  </nav>
+</header>
+<section class="ph"><div class="wrap"><p class="en">SEMINAR</p><h1>セミナーのお申し込み</h1><p>お支払いは銀行振込かクレジットカードをお選びいただけます。</p></div></section>
+
+<section class="sec sec-bg">
+  <div class="wrap">
+    <div class="sm-info" id="info"></div>
+
+    <form class="form" id="smForm" novalidate>
+      <label id="pickWrap">セミナー<small>必須</small><select name="セミナー" id="pick" required></select></label>
+      <label>会社名<input name="会社名"></label>
+      <label>お名前<small>必須</small><input name="お名前" required></label>
+      <label>メールアドレス<small>必須</small><input type="email" name="email" required></label>
+      <label>電話番号<small>必須</small><input type="tel" name="電話番号" required></label>
+      <label>参加人数<small>必須</small><select name="参加人数" id="num"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <p class="total">参加費の合計 <b id="sum"></b></p>
+      <fieldset>
+        <legend>お支払い方法<small>必須</small></legend>
+        <div class="pay">
+          <label><input type="radio" name="お支払い方法" value="銀行振込" checked><span>銀行振込<small>お申し込みのあと、振込先をご案内します</small></span></label>
+          <label id="cardOpt"><input type="radio" name="お支払い方法" value="クレジットカード"><span>クレジットカード<small>このあと、お支払い画面に進みます</small></span></label>
+        </div>
+      </fieldset>
+      <p class="agree">お申し込みの前に、<a href="tokusho.html">キャンセル・返金の規定</a>をご確認ください。送信いただいた内容は、セミナーの受付と開催のご連絡のために使います。<a href="privacy.html">プライバシーポリシー</a></p>
+      <p class="err" id="err" hidden></p>
+      <button class="btn btn-gold btn-w" type="submit" id="go">申し込む</button>
+    </form>
+
+    <div class="done-box" id="done" hidden></div>
+  </div>
+</section>
+<script>
+/* ===== ここを書きかえて使います ===== */
+// セミナーの一覧（開催するたびに追加。終わったものは消す）
+// stripe: Stripeで作った支払いリンクのURL。空のままだとカード払いは選べません
+var SEMINARS = [
+  { title: "（例）AI活用セミナー", date: "2027年〇月〇日（〇）14:00〜16:00", place: "千葉市内の会場（オンライン参加もできます）", price: 5000, stripe: "" }
+];
+// 振込先
+var BANK = { bank: "〇〇銀行 〇〇支店", type: "普通", number: "〇〇〇〇〇〇〇", holder: "カ）ココロザシ" };
+// 振込期限
+var DEADLINE = "お申し込みから〇日以内";
+/* ===================================== */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $("smForm"), pick = $("pick"), num = $("num");
+  var yen = function (n) { return n.toLocaleString("ja-JP") + "円"; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+
+  SEMINARS.forEach(function (s, i) { var o = document.createElement("option"); o.value = i; o.textContent = s.title + "　" + s.date; pick.appendChild(o); });
+  if (SEMINARS.length < 2) $("pickWrap").hidden = true;
+
+  function cur() { return SEMINARS[+pick.value || 0]; }
+  function update() {
+    var s = cur();
+    $("info").innerHTML = "<h2>" + esc(s.title) + "</h2><dl><dt>日時</dt><dd>" + esc(s.date) + "</dd><dt>場所</dt><dd>" + esc(s.place) + "</dd><dt>参加費</dt><dd>" + yen(s.price) + "（税込・1名）</dd></dl>";
+    $("sum").textContent = yen(s.price * +num.value);
+    var card = form.querySelector('input[value="クレジットカード"]');
+    $("cardOpt").hidden = !s.stripe;
+    if (!s.stripe && card.checked) form.querySelector('input[value="銀行振込"]').checked = true;
+  }
+  pick.addEventListener("change", update); num.addEventListener("change", update); update();
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var err = $("err");
+    if (!form.checkValidity()) { err.textContent = "必須の項目を入れてください"; err.hidden = false; form.reportValidity(); return; }
+    err.hidden = true;
+    var s = cur(), n = +num.value, total = s.price * n;
+    var pay = form.querySelector('input[name="お支払い方法"]:checked').value;
+    var fd = new FormData(form);
+    fd.set("セミナー", s.title + "（" + s.date + "）");
+    fd.set("合計金額", yen(total));
+    fd.set("_subject", "【セミナー申込】" + s.title + "／" + pay);
+    $("go").disabled = true; $("go").textContent = "送信しています…";
+    fetch("https://formspree.io/f/mqenvyna", { method: "POST", body: fd, headers: { Accept: "application/json" } })
+      .then(function (r) { if (!r.ok) throw 0; })
+      .then(function () {
+        form.hidden = true;
+        var d = $("done"); d.hidden = false;
+        if (pay === "クレジットカード") {
+          d.innerHTML = "<h2>お申し込みを受け付けました</h2><p>続けて、クレジットカードのお支払い画面に進みます。自動で切り替わらないときは、下のボタンを押してください。</p>" +
+            (n > 1 ? "<p><b>お支払い画面で、数量を「" + n + "」に変えてください。</b></p>" : "") +
+            '<a class="btn btn-gold btn-w" id="toPay">お支払い画面へ進む</a>';
+          var url = s.stripe + (s.stripe.indexOf("?") < 0 ? "?" : "&") + "prefilled_email=" + encodeURIComponent(fd.get("email"));
+          $("toPay").href = url;
+          setTimeout(function () { location.href = url; }, n > 1 ? 4000 : 1500);
+        } else {
+          d.innerHTML = "<h2>お申し込みを受け付けました</h2><p>下の口座に、参加費をお振り込みください。入金を確認したら、メールでお知らせします。</p>" +
+            "<table><tr><th>振込先</th><td>" + esc(BANK.bank) + "</td></tr><tr><th>口座</th><td>" + esc(BANK.type) + "　" + esc(BANK.number) + "</td></tr><tr><th>名義</th><td>" + esc(BANK.holder) + "</td></tr>" +
+            "<tr><th>金額</th><td><b>" + yen(total) + "</b>（" + n + "名分）</td></tr><tr><th>期限</th><td>" + esc(DEADLINE) + "</td></tr></table>" +
+            "<p>振込手数料はお客様のご負担でお願いします。ご不明な点は 043-400-3610（9:00〜18:00・木曜定休）までお電話ください。</p>";
+        }
+        scrollTo(0, d.getBoundingClientRect().top + scrollY - 100);
+      })
+      .catch(function () {
+        $("go").disabled = false; $("go").textContent = "申し込む";
+        err.textContent = "送信できませんでした。時間をおいてもう一度お試しいただくか、043-400-3610 までお電話ください。"; err.hidden = false;
+      });
+  });
+})();
+</script>
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-in">
+      <div>
+        <p class="fl"><img src="assets/img/logo.png" alt=""><b>株式会社こころざし</b></p>
+        <p style="margin:0">外国人材の受け入れ相談窓口（協同組合・登録支援機関等のご紹介）<br>
+        〒260-0814 千葉県千葉市中央区南生実町1181-37<br>
+        TEL 043-400-3610（9:00〜18:00・木曜定休）<br>chiba@kokorozashi-support.com</p>
+      </div>
+      <div><ul><li><a href="index.html">トップ</a></li><li><a href="seido.html">制度のちがい</a></li><li><a href="gyoushu.html">業種別</a></li><li><a href="flow.html">ご相談の流れ</a></li><li><a href="company.html">会社概要</a></li><li><a href="shindan.html">3分で受け入れ診断</a></li><li><a href="recruit.html">採用情報</a></li><li><a href="privacy.html">プライバシーポリシー</a></li><li><a href="tokusho.html">特定商取引法に基づく表記</a></li></ul></div>
+    </div>
+    <p class="ft-other">ほかの事業：<a href="https://souzoku.kokorozashi-support.com/">相続の棚卸し</a><a href="https://seisaku.kokorozashi-support.com/">HP・公式LINE制作</a><a href="https://news.kokorozashi-support.com/">最新情報</a></p>
+    <p class="ft-cp">© 株式会社こころざし</p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25b349b0f752403393757a30507615bf"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/halloween.js" defer></script>
+</body>
+</html>
